@@ -1,13 +1,30 @@
 # Author: Tshegofatso
 
-**Vertical vs. horizontal software:** vertical software is designed for a particular industry; horizontal software supports needs common to many industries.
+Section 1: Data Modeling Theory
 
-**Real-time vs. batch processing:** real-time processing handles data as it arrives; batch processing handles a group of data together later.
+ 1. ER Components
 
-**Redundancy and keys:** repeated data can become inconsistent. A primary key identifies a row; a foreign key points to a row in another table.
+**entity** is something the system stores information about. In an online bookstore, a Customer is an entity because the bookstore keeps records about its customers.
 
-**Course platform ER example:** Student and Course can be entities. Their relationship is enrollment. A conceptual model shows the idea; a physical model shows the database details.
+**attribute** is a detail that describes an entity. For example, a Customer can have a customer ID, name, and email address.
 
+**relationship** describes how entities are connected. For example, a Customer places an Order.
+
+2. Data Model Levels
+
+**Conceptual Data Model** shows the main entities and how they relate. Business users, analysts, and data modelers can work together to create it. Its focus is explaining the data requirements clearly without database implementation details.
+
+**Physical Data Model** describes how the database will store the data. Database designers and developers create it. Its focus is tables, columns, data types, primary keys, foreign keys, and other implementation details.
+
+Section 2: ER-to-Relational Model
+
+1. Customer and Order Structure
+
+**Customer** attributes: customer_id, full_name, email
+**Order** attributes: order_id, order_date, total_amount
+**Relationship:** One customer can place many orders. Each order belongs to one customer.
+
+The `customer_id` primary key in the Customer table is referenced by the `customer_id` foreign key in the Orders table.
 
 
 **psql work**
